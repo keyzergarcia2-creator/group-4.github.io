@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Echo Bliss | School Band</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #1e1e2f;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #1e1e2f;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1e1e2f;
+      color: white;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Echo Bliss</h1>
+    <p>More than a band — a team, a family, a shared passion 🎶✨</p>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <div class="card">
+      <p>
+        Echo Bliss is our school band made up of eight dedicated members,
+        united by our love for music. Together, we create energetic performances,
+        support one another, and proudly represent our school.
+      </p>
+      <p>
+        Echo Bliss is more than just a band—it’s a team, a family, and a shared passion.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Role in School Events</h2>
+    <div class="card">
+      <p>
+        As a service group in school events, Echo Bliss provides live music that sets
+        the rhythm and energy of every occasion. Our synchronized beats and melodies
+        create an engaging atmosphere that brings life, excitement, and school spirit
+        to each event we perform in.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Echo Bliss | School Band</p>
+  </footer>
+
+</body>
+</html>
